@@ -1,0 +1,19 @@
+# environments and scratch
+.venv/
+.tmp/
+__pycache__/
+*.pyc
+
+# data, weights and features (download or regenerate)
+data/
+checkpoints/
+emb/
+third_party/
+*.npz
+*.pt
+*.pth
+*.zip
+*.tar.gz
+
+# generated Kaggle kernels
+kaggle_jobs/out/

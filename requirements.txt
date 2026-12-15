@@ -1,0 +1,15 @@
+# baltta, inside IRRA_UATTA
+torch
+torchvision
+numpy
+pyyaml
+easydict
+prettytable
+ftfy
+regex
+ruamel.yaml
+peft
+tensorboard
+
+# pushing the Kaggle kernels
+kaggle
