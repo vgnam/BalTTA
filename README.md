@@ -1,6 +1,11 @@
 # BalTTA: Balanced Test-Time Adaptation for Text-Based Person Search
 
-Official code for **Balanced Pseudo-Labels for Test-Time Adaptation in Text-Based Person Search**, accepted at the Workshop on New Frontiers in Information Retrieval (Frontier IR) at AAAI 2027. [[Paper](https://drive.google.com/drive/folders/14g2pbpz63Wck2EN75IDRgeXFagyjP-YM)]
+[![Paper: PDF](https://img.shields.io/badge/Paper-PDF-b31b1b?labelColor=555555&logo=adobeacrobatreader&logoColor=white)](paper/BalTTA.pdf)
+![Frontier IR: AAAI 2027](https://img.shields.io/badge/Frontier_IR-AAAI_2027-3776ab?labelColor=555555)
+![Hardware: one T4 GPU](https://img.shields.io/badge/Hardware-one_T4_GPU-0f8a78?labelColor=555555)
+![Datasets: 4](https://img.shields.io/badge/Datasets-4-7e57c2?labelColor=555555)
+
+Official code for **Balanced Pseudo-Labels for Test-Time Adaptation in Text-Based Person Search**, accepted at the Workshop on New Frontiers in Information Retrieval (Frontier IR) at AAAI 2027.
 
 BalTTA adapts a pretrained text-based person search (TBPS) model to an unlabeled target test split. Self-training on nearest-neighbour pseudo-labels suffers from hubness: a few gallery images attract many captions and are reinforced at every step. BalTTA instead assigns captions to images with balanced optimal transport (OT).
 
